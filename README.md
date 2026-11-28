@@ -22,7 +22,9 @@ https://t.me/darina_geo
    
 
 
-**My CV:**   [DarinaG_DataAnalyst.pdf](https://github.com/user-attachments/files/26047335/DarinaG_DataAnalyst.pdf)
+**My CV:**   
+[CV_DataAnalyst.pdf](https://github.com/user-attachments/files/35554075/CV_DarinaG_DataAnalyst.pdf)  
+
            
 __________            
 
