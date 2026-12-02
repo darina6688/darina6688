@@ -69,13 +69,13 @@ _____________
 
 | Название курса | Ссылка на сертификат| 
 |----------------|-----------------|
-|Karpov.courses "Аналитик данных" |https://lab.karpov.courses/certificate/bf0ff511-a904-47c6-9430-c688c5533de5/en/|
-|"Симулятор SQL" (Karpov.courses) |https://lab.karpov.courses/certificate/14dc3eec-554f-4453-bae0-117e72c6ff1b/en/ |
-|"Поколение Python": курс для начинающих |https://stepik.org/cert/2118143 |
-|"Поколение Python": курс для продвинутых |https://stepik.org/cert/2188013 |
-|Интерактивный тренажер по SQL |https://stepik.org/cert/2350013 |
-|Основы статистики |https://stepik.org/cert/2233562 |
-|BI-конкурс от Analytic Workspace "Покажи смысл" |[cert_AW.pdf](https://github.com/user-attachments/files/16408976/cert_AW.pdf) |
+| Karpov.courses "Data Analyst" |https://lab.karpov.courses/certificate/bf0ff511-a904-47c6-9430-c688c5533de5/en/|
+| "SQL Simulator" (Karpov.courses) |https://lab.karpov.courses/certificate/14dc3eec-554f-4453-bae0-117e72c6ff1b/en/ |
+|"Generation Python": Beginner Course |https://stepik.org/cert/2118143 |
+|"Generation Python": Advanced Course |https://stepik.org/cert/2188013 |
+|Interactive SQL Trainer |https://stepik.org/cert/2350013 |
+|Fundamentals of Statistics |https://stepik.org/cert/2233562 |
+|BI Contest by Analytic Workspace "Reveal the Insight" |[cert_AW.pdf](https://github.com/user-attachments/files/16408976/cert_AW.pdf) |
 
 ________________
 
