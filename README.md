@@ -5,12 +5,16 @@
 -->
 
 
-I'm Darina, from Moscow.  
-I love working with data, processing and analyzing it to identify patterns and trends, searching for the most important metrics, and also visualizing them and presenting the results of my work.  
-I'd like to expand my knowledge of Python and SQL, using these skills in data analysis and solving different global and interesting problems.  
-2 years ago I've completed studing on Karpov.courses for «Data Analyst».  
+I'm Darina, a Data Analyst with 5+ years of experience.  
+I love working with data: processing it, finding patterns, and turning numbers into clear visuals that help businesses make better decisions.  
 
-In this profile I post my projects, that I've solved during my studies and also my pet-projects.  
+_My core skills:_
+- Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly)  
+- SQL (MS SQL Server, PostgreSQL)  
+- Power BI, Tableau, Redash  
+- ETL pipeline design and report automation  
+
+I graduated from Karpov.courses as a Data Analyst, and since then I've been growing through real projects in logistics, sales, and commercial analytics.  
 
 I believe that being an analyst helps people to make better decisions and improve their lives. Data analyst is a profession that requires a lot of effort and knowledge, but it also brings great satisfaction and joy in achieving results.  
 In my free time I broaden my horizons by reading books, studying English and German, and of course, the best activity for me is travelling.  
