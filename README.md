@@ -17,7 +17,7 @@ In my free time I broaden my horizons by reading books, studying English and Ger
 
 
 **My contacs:**   
-darina-geo@yandex.ru  
+darina.geo88@gmail.com   
 https://t.me/darina_geo   
    
 
