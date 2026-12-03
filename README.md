@@ -67,7 +67,7 @@ _____________
 
 ### Courses:    
 
-| Название курса | Ссылка на сертификат| 
+| Course Name | Link to Sertificate| 
 |----------------|-----------------|
 | Karpov.courses "Data Analyst" |https://lab.karpov.courses/certificate/bf0ff511-a904-47c6-9430-c688c5533de5/en/|
 | "SQL Simulator" (Karpov.courses) |https://lab.karpov.courses/certificate/14dc3eec-554f-4453-bae0-117e72c6ff1b/en/ |
@@ -82,13 +82,13 @@ ________________
 ### 📖 **My projects:**  
  
 
-|Название проекта| Описание проекта| Стек|
+|Project Name| Description| Stack|
 |----------------|-----------------|-----|
-|[Проект e-learning](https://github.com/darina6688/Python/tree/main/First%20Project) | Исследование образовательной платформы с курсами и данными по студентам, анализ успеваемости студентов. Проведен разведочный анализ данных (EDA), а также RFM-анализ, разделение студентов на категории. |**Pandas, Numpy, Seaborn, Requests** |
-|[Отток водителей в сервисе такси](https://github.com/darina6688/Statistics/blob/main/stat_taxi_churn.ipynb) |Анализ данных такси-компании по водителям и их оттоку, проверка гипотез, принятие решений о необходимых изменениях. |**Pandas, Numpy, Seaborn, SciPy, Pingouin, Statsmodels** |
-|[Приложение знакомств](https://github.com/darina6688/Statistics/blob/main/ab_proj_dating.ipynb) |Проверка алгоритма поиска анкет, проведение АБ-теста, выводы о влиянии изменений на качество сервиса |**Pandas, Numpy, Seaborn, SciPy, Pingouin, Statsmodels**  |
-|[Приложение доставки](https://github.com/darina6688/Statistics/blob/main/ab_proj_delivery.ipynb) |Проверка эффективности рекомендательной системы приложения, проведение АБ-теста, выбор и сравнение метрик. |**Pandas, Numpy, Seaborn, SciPy, Pingouin, Statsmodels**  | 
-|Дашборды [Вакансии](https://public.tableau.com/app/profile/darina.gazizova/viz/practice_lesson2/vacancy_hh) и [Hospitality](https://public.tableau.com/app/profile/darina.gazizova/viz/Karpov_Inn/Dashboard2)|Подключение к БД, построение графиков, верстка дашборда |**Tableau**|
-|[Проект образовательной платформы](https://github.com/darina6688/EduPlatform_Project/blob/main/edtech_project.ipynb) |Проведение АБ-теста образовательной платформы, анализ метрик, написание функции для автоматической подгрузки информации и для автоматической загрузки графиков. | **Pandas, Numpy, Seaborn, SciPy, Pingouin, Statsmodels** |
-|Дашборд  ["Бронирования и выручка Авиасейлс"](https://github.com/user-attachments/assets/62c9443f-9b94-4a6b-b5de-5274ac462f79) |Дашборд разрабатывался в рамках конкурса от Analytic Workspace "Покажи смысл". Подключение к БД, выполнение запроса SQL, построение графиков, верстка дашборда |**Analytic Workspace**|  
+|[E-learning Platform Analysis](https://github.com/darina6688/Python/tree/main/First%20Project) | Analyzed an e-learning platform using course and student data to track performance. Conducted Exploratory Data Analysis (EDA) and RFM analysis to segment students into key categories. |**Pandas, Numpy, Seaborn, Requests** |
+|[Taxi Driver Churn Analysis](https://github.com/darina6688/Statistics/blob/main/stat_taxi_churn.ipynb) |Analyzed taxi company data to understand driver churn. Tested hypotheses and provided data-driven recommendations for business improvements. |**Pandas, Numpy, Seaborn, SciPy, Pingouin, Statsmodels** |
+|[Dating App Analysis](https://github.com/darina6688/Statistics/blob/main/ab_proj_dating.ipynb) |Evaluated the profile matching algorithm and conducted an A/B test. Analyzed the results to understand the impact of changes on service quality. |**Pandas, Numpy, Seaborn, SciPy, Pingouin, Statsmodels**  |
+|[Delivery App Project](https://github.com/darina6688/Statistics/blob/main/ab_proj_delivery.ipynb) |Evaluated the efficiency of the app's recommendation system. Conducted an A/B test, selected key metrics, and compared results to measure success. |**Pandas, Numpy, Seaborn, SciPy, Pingouin, Statsmodels**  | 
+|Dashboards [Job Vacancies](https://public.tableau.com/app/profile/darina.gazizova/viz/practice_lesson2/vacancy_hh) и [Hospitality](https://public.tableau.com/app/profile/darina.gazizova/viz/Karpov_Inn/Dashboard2)|Connected to the database, built charts, and designed the final dashboard layout. |**Tableau**|
+|[E-learning Platform A/B Testing](https://github.com/darina6688/EduPlatform_Project/blob/main/edtech_project.ipynb) |Conducted an A/B test for the e-learning platform and analyzed key metrics. Wrote Python functions to automate data fetching and chart generation. | **Pandas, Numpy, Seaborn, SciPy, Pingouin, Statsmodels** |
+|Dashboard ["Aviasales Bookings & Revenue"](https://github.com/user-attachments/assets/62c9443f-9b94-4a6b-b5de-5274ac462f79) |Developed for the Analytic Workspace contest "Reveal the Insight". Connected to the database, wrote SQL queries, built charts, and designed the dashboard. |**Analytic Workspace**|  
 
