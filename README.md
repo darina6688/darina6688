@@ -29,6 +29,13 @@ https://t.me/darina_geo
 **My CV:**   
 [CV_DataAnalyst.pdf](https://github.com/user-attachments/files/35554075/CV_DarinaG_DataAnalyst.pdf)  
 
+
+### 🌐 Explore My Portfolio
+
+Want to see the dashboards and projects in action? Visit my interactive portfolio website:
+
+👉 **[darina6688.github.io](https://darina6688.github.io/)**
+
            
 __________            
 
